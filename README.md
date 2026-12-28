@@ -73,3 +73,77 @@ Castellano y gallego nativos · Inglés B1
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paula-fernández-fernández-42573b1a9)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paulita.fdez2003@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://paaulafdzzz.github.io/paaulafdzzz-portfolio-publico/)
+
+---
+
+# 👩‍💻 Paula Fernández Fernández
+
+### Junior IT Technician · Systems · Networking · Cybersecurity
+
+📍 Vilagarcía de Arousa, Pontevedra
+🎯 Preparing **eJPT Certification**
+🔐 Cybersecurity Specialization
+
+---
+
+## About me
+
+Higher Technician in **ASIR** and in **Telecommunications and Computer Systems**, with a specialization in cybersecurity. Hands-on experience in N1/N2 IT support, administration of Windows/Linux/macOS environments, Microsoft 365 / Entra ID, VPN and security tools such as Defender and ESET.
+
+---
+
+## Stack
+
+| Area | Technologies |
+|------|--------------|
+| **Systems** | Windows · Linux · macOS · Active Directory · Proxmox · VMware · VirtualBox |
+| **Networking** | TCP/IP · DNS · DHCP · Switches · Wi-Fi APs |
+| **VPN** | WireGuard · OpenVPN · L2TP |
+| **Security** | Microsoft Defender · ESET · Backups |
+| **Microsoft 365** | Entra ID · Office |
+| **Services** | Apache · MySQL |
+
+---
+
+## Experience
+
+**🛠️ IT Support Technician N1/N2 — GOC**  
+*May – November 2026*
+
+- Servers and VMs on Proxmox + backup verification
+- Hardware/software incident resolution
+- Configuration of switches, Wi-Fi APs and VPNs
+- macOS integration into Active Directory
+- Microsoft 365 / Entra ID administration
+- Vulnerability review with Defender and ESET
+
+**💻 IT Technician — STIN S.L**  
+*March – June 2025*
+
+- Hardware/software repair
+- Windows/Linux installation
+- End-user technical support
+
+---
+
+## Education
+
+- 🎓 **eJPT Certification** — In progress
+- 🔐 **Cybersecurity Specialization Course** — 2026
+- 🖥️ **Higher Technician in ASIR** — 2025
+- 📡 **Higher Technician in Telecommunications and Computer Systems** — 2023
+- ⚡ **KNX ETS Certification** — 2022
+
+---
+
+## Languages
+
+Spanish · Galician · English B1
+
+---
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paula-fernández-fernández-42573b1a9)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:paulita.fdez2003@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=githubpages&logoColor=white)](https://paaulafdzzz.github.io/paaulafdzzz-portfolio-publico/)
