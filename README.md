@@ -9,6 +9,7 @@ Técnica Superior en Administración de Sistemas Informáticos en Red y en Siste
 ## 🛠️ Competencias técnicas
 
 **Sistemas**
+
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
@@ -17,15 +18,18 @@ Técnica Superior en Administración de Sistemas Informáticos en Red y en Siste
 ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
 
 **Redes y VPN**
+
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-4B8BBE?style=for-the-badge)
 ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white)
 ![OpenVPN](https://img.shields.io/badge/OpenVPN-EA7E20?style=for-the-badge&logo=openvpn&logoColor=white)
 
 **Seguridad**
+
 ![Microsoft Defender](https://img.shields.io/badge/Microsoft%20Defender-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![ESET](https://img.shields.io/badge/ESET-00A4E4?style=for-the-badge&logo=eset&logoColor=white)
 
 **Microsoft 365 y servicios**
+
 ![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
 ![Entra ID](https://img.shields.io/badge/Entra%20ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
