@@ -1,3 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paula Fernández Fernández | Portfolio IT</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header {
+      margin-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2rem;
+    }
+    h1 { font-size: 2.2rem; margin-bottom: 0.3rem; }
+    .subtitle {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+    .bio { color: var(--muted); max-width: 700px; margin-bottom: 1.5rem; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn {
+      display: inline-block;
+      background-color: var(--card);
+      color: var(--text);
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+    .btn:hover {
+      background-color: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+    }
+    section { margin-bottom: 3rem; }
+    h2 {
+      font-size: 1.4rem;
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+    @media (max-width: 600px) {
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .skill-card {
+      background-color: var(--card);
+      padding: 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .skill-card h3 {
+      font-size: 0.95rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .skill-card p { font-size: 0.9rem; color: var(--muted); }
+    .projects-list { display: grid; grid-template-columns: 1fr; gap: 0.75rem; }
+    .project-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: var(--card);
+      padding: 1rem 1.2rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--text);
+      transition: border-color 0.2s, transform 0.1s;
+    }
+    .project-item:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .project-title { font-weight: 500; padding-right: 1rem; }
+    .tag {
+      font-size: 0.75rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background-color: #0f172a;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      white-space: nowrap;
+    }
+    .loading, .error {
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 1rem;
+      background-color: var(--card);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Paula Fernández Fernández</h1>
+      <p class="subtitle">Técnica IT Junior · Sistemas · Redes · Ciberseguridad</p>
+      <p class="bio">
+        Técnica Superior en ASIR y en Sistemas de Telecomunicaciones e Informáticos, con especialización en Ciberseguridad y preparando la certificación eJPT. Experiencia en soporte IT N1/N2, administración de Windows/Linux/macOS, Microsoft 365 / Entra ID, VPN y herramientas de seguridad como Defender y ESET.
+      </p>
+      <div class="contact-links">
+        <a class="btn" href="https://www.linkedin.com/in/paula-fernández-fernández-42573b1a9" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:paulita.fdez2003@gmail.com">Email</a>
+        <a class="btn" href="https://github.com/paaulafdzzz" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>🛠️ Competencias técnicas</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Sistemas</h3>
+          <p>Windows · Linux · macOS · Active Directory · Proxmox · VMware · VirtualBox</p>
+        </div>
+        <div class="skill-card">
+          <h3>Redes y VPN</h3>
+          <p>TCP/IP · DNS · DHCP · Switches · AP Wi-Fi · WireGuard · OpenVPN · L2TP</p>
+        </div>
+        <div class="skill-card">
+          <h3>Seguridad</h3>
+          <p>Microsoft Defender · ESET · Copias de seguridad · Ciberseguridad</p>
+        </div>
+        <div class="skill-card">
+          <h3>Servicios y M365</h3>
+          <p>Microsoft 365 · Entra ID · Office · Apache · MySQL</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>📄 Documentación y Prácticas</h2>
+      <div id="pdf-list" class="projects-list">
+        <div class="loading">Cargando documentos...</div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Paula Fernández Fernández · Actualizado en GitHub Pages</p>
+    </footer>
+  </div>
+
   <script>
     const repo = 'paaulafdzzz/paaulafdzzz-portfolio-publico';
     const path = 'docs';
@@ -64,3 +245,5 @@
         listContainer.innerHTML = '<div class="error">No se pudo cargar la lista de documentos. Inténtalo de nuevo más tarde.</div>';
       });
   </script>
+</body>
+</html>
